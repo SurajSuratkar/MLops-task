@@ -1,0 +1,12 @@
+2026-07-02 18:47:59 | INFO     | Job start
+2026-07-02 18:47:59 | INFO     | Args: input=data.csv config=config.yaml output=metrics.json log_file=run.log
+2026-07-02 18:47:59 | INFO     | Config loaded + validated: seed=42, window=5, version=v1
+2026-07-02 18:47:59 | INFO     | Random seed set to 42 for deterministic execution
+2026-07-02 18:47:59 | INFO     | Rows loaded from 'data.csv': 10000
+2026-07-02 18:47:59 | INFO     | Computing rolling mean on 'close' (window=5)
+2026-07-02 18:47:59 | INFO     | Rolling mean computation done
+2026-07-02 18:47:59 | INFO     | Generating binary signal (1 if close > rolling_mean else 0)
+2026-07-02 18:47:59 | INFO     | Signal generation done
+2026-07-02 18:47:59 | INFO     | Metrics summary: rows_processed=9996 signal_rate=0.4991 latency_ms=65
+2026-07-02 18:47:59 | INFO     | Metrics written to 'metrics.json': {"version": "v1", "rows_processed": 9996, "metric": "signal_rate", "value": 0.4991, "latency_ms": 65, "seed": 42, "status": "success"}
+2026-07-02 18:47:59 | INFO     | Job end: status=success
